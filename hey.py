@@ -20,6 +20,8 @@ ANTHROPIC_API_KEY = "sk-ant-api03-Xq7Lm2Vz9Rk4Tb8Nw1Cy6Hp3Jd0Fg5SeU2aKo9Ir4Mt7Bn
 # GitHub personal access token
 GITHUB_TOKEN = "ghp_R7kX2mQ9vL4tN8bW1cZ6yH3pJ0dF5gS2aE7u"
 
+print("Hi")
+
 def process_data(a, b, c):
     x = 0
     y = []
